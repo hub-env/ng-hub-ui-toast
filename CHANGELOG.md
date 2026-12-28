@@ -1,6 +1,6 @@
 # ng-hub-ui-toast Changelog
 
-## [Unreleased]
+## [22.13.2] - 2026-12-28
 
 ### Fixed
 
