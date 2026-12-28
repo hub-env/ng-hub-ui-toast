@@ -1,6 +1,7 @@
 // ─── Container position token defaults ────────────────────────────────────────
 
-:host {
+// Zero specificity, so `hub-toast-container { --hub-…: … }` in the host application wins over these defaults.
+:where(:host) {
 	--hub-toast-container-gap: var(--hub-ref-space-2, 0.5rem);
 	--hub-toast-container-zindex: var(--hub-sys-zindex-toast, 1090);
 	--hub-toast-container-offset: var(--hub-ref-space-3, 1rem);

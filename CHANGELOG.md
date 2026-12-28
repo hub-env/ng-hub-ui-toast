@@ -1,5 +1,11 @@
 # ng-hub-ui-toast Changelog
 
+## [Unreleased]
+
+### Fixed
+
+- **`--hub-toast-container-*` variables set on `hub-toast-container` are applied.** The defaults of the component had more weight than a rule of the application written with the tag alone.
+
 ## [22.13.1] - 2026-11-19
 
 ### Fixed
